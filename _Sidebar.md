@@ -2,7 +2,7 @@
 - [Home][home]
 - [JSLive][jslive]
   - [Gauge][jslivegauge]
-  - [Gauge]{jsliveDo
+  - [Doughnut & Pie][jsliveDoughnutPie]
 
 
 [home]: https://github.com/Acer90/SymconModule/wiki
