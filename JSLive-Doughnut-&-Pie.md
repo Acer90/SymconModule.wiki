@@ -14,31 +14,36 @@ Unter Legende kann das Aussehen der Auflistung der Datenpunkte modifiziert werde
 Wir haben einige der von Google-Fonts ( Browse Fonts - Google Fonts) zur Verfügung gestellten Schriften als Vorauswahl in die Module integriert. Damit sollten alle Bedürfnisse abgedeckt sein. Von kondensed bis auffällig. Bitte schaut Euch immer an, welche Auswirkung die Schriftauswahl hat.
 Am Besten macht es sich, über „öffne Link“ das Ergebnis Eurer Einstellungen direkt im Browser zu betrachten. Ihr braucht den Link nur einmalig aufrufen und er passt sich immer, wenn Ihr auf „Einstellungen übernehmen“ klickt an.
 Der Punkt „Box Breite“ bestimmt in der Legende die Breite der Farbbox:
+
 Boxbreite 10: ![PIE_BOX_10](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_10.png) Boxbreite 120: ![PIE_Box_120](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_120.png)
 
 Position: Position der LEgende (LInks, rechts, oben, unten
 
-image image
+![PIE_Legende_Links](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Legende_links.png)![PIE_Legende_Oben](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Legende_oben.png)
 
 Ausrichtung: Legt die vertikale Position im Doughnut/Pie fest:
-Links/Anfang:image
 
-Links/Mitte:image
+Links/Anfang:
+![PIE_Legende_Anfang](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Legende_Vertikal_Anfang.png)
 
-Links/Ende: image
+Links/Mitte:
+![PIE_Legende_Mitte](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Legende_Vertikal_Mitte.png)
+
+Links/Ende:
+![PIE_Legende_Ende](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Legende_Vertikal_Ende.png)
 
 ### 3. Tooltips
 Wenn Ihr den Doughnut oder den Pie ohne Werte darstellen wollt, und nur die Daten sehen wollt, wenn Ihr auf das entsprechende Feld geht, dann kommen die Tooltips zum Einsatz:
 
-image
+![PIE_Tooltipps](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Tooltipps.png)
 
 Dabei gibt es zwei Positionen der Tooltips: „Nearest“, also zentral im Bereich, so wie im Bild oben. Und „Average“ dementsprechend weit entfernt vom Bereich:
 
-image
+![PIE_Tooltip_Average](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Tooltipps_Average.png)
 
 Bei den Tooltips könnt Ihr den Einzelwert (Point/Index) oder die Werte der gesamten Datenreihe (dataset) anzeigen lassen:
 
-image
+![PIE_Tooltip_Dataset](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Tooltipps_Dataset.png)
 
 Als nettes Gimick könnt Ihr dann noch die Ecken des Tooltips mittels „Eckradius“ anpassen. Auf die Möglichkeiten der Schriftvariationen werde ich hier im Einzelnen nicht mehr eingehen, da ich diese als selbsterklärend erachte.
 
@@ -50,26 +55,33 @@ Aber zu den Werten:
 
 „Anfang“ gibt den Start-Winkel des Doughnuts an. 0° entspricht hier demzufolge Oben. 180° Also Unten. Die Länge gibt den Umfang vor. Damit wird also der Doughnut beschnitten. 360° gibt einen ganzen Doughnut, 270° einen Dreiviertel, 180° einen Halben und 90° logischerweise dann einen Viertel.
 
-image image image image
+![PIE_Rotatio1_1](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Drehung_1.png)![PIE_Rotation_2](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Drehung_2.png)![PIE_Rotation_3](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Drehung_3.png)![PIE_Rotation_4](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Drehung_4.png)
 
 Wenn mir also ein Viertel reicht, kann ich dann noch mit dem Anfang bestimmen, ob er Oben anfängt (Siehe Bilder oben) oder, ob er versetzt anfängt. Gebe ich also bei Anfang statt 0° 45° ein, sieht das Ganze so aus:
 
-image
+![PIE_Rotation_45](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Drehung_45_Grad.png)
 
 Also eine Menge Möglichkeiten zum Spielen.
 
 ### 5. Animation
 Wie schon bei der Gauge, sind auch Doughnut und Pie animiert. Was das genau bedeutet zeige ich Euch an einem kleinen Beispiel. Bitte auch hier austesten, was geht (ist gar nicht so schwer).
 
-GIF 01.06.2021 11-11-54
+![PIE_Animation](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Animation.gif)
 
 Spätestens jetzt dürfte Jeder wissen, ich LIEBE Bouncing. :grinning:
-@Acer90 hat unter dem Punkt Animation den Link der Quelle gesetzt ( Easing Functions Cheat Sheet (easings.net) 2). Da erfahrt ihr im Detail, was bei welcher Animation passiert. Das erspart mir hier ne Menge Tipparbeit. Danke @Acer90 :joy:
+Acer90 hat unter dem Punkt Animation den Link der Quelle im Modul gesetzt [ Easing Functions Cheat Sheet](https://easings.net/). Da erfahrt ihr im Detail, was bei welcher Animation passiert. Das erspart mir hier ne Menge Tipparbeit. Danke Acer90 :joy:
 
 ### 6. DataLabels
-Die DataLabels beschreiben die Werte, die in den einzelnen Datenbereichen angezeigt werden. Verankerung und Ausrichtung geben hier die Position in dem Datenbereich der Grafik an. Verankerung regelt die Position am Äußeren Rand (Ende) der Daten, Mittig (mittig) oder am Inneren Rand (Anfang):
+Die DataLabels beschreiben die Werte, die in den einzelnen Datenbereichen angezeigt werden. Verankerung und Ausrichtung geben hier die Position in dem Datenbereich der Grafik an. Verankerung regelt die Position am:
 
-image image image
+Äußeren Rand (Ende)
+![PIE_DataLabels_Ouside](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Datalabels_Outside.png)
+
+Mittig (mittig)
+![PIE_DataLabels_Center](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Datalabels_Center.png)
+
+Inneren Rand (Anfang):
+![PIE_DataLabels_Inside](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Datalabels_Inside.png)
 
 Mit der „Ausrichtung“ kann man dann die Position noch fein justieren. So bedeutet zum Beispiel:
 Verankerung: mittig | Ausrichtung: Rechts, das das Daten Label rechts des Mittelpunkts des Datenfeldes angezeigt wird.
