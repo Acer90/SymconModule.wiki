@@ -36,14 +36,14 @@ Hier bestimmt der Startpunkt die Entfernung vom Mittelpunkt und das Ende die Nä
 
 ![Gauge_Needle_Line](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Needle_Line.png)
 
-###5. Wert
+### 5. Wert
 Hier kann definiert werden, mit welcher Farbe/Schrift der Wert als Text UNTER der Gauge dargestellt wird. WICHTIG: Wenn Ihr eine Halbkreis-Gauge entwerft, solltet Ihr die Nutzung der Wert-Anzeige vermeiden. Diese erscheint nicht direkt unter dem Halbkreis, sondern unterhalb des gedachten Vollkreis, also weit entfernt von der dargestellten Gauge:
 
 ![Gauge_Wert](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Wert.png)
 
 Das lässt sich auch nicht anders ausrichten.
 
-6. Fortschrittsbalken
+### 6. Fortschrittsbalken
 Neben der Nadel/Zeigerdarstellung bietet die Gauge noch die Anzeige eines Fortschrittbalkens:
 
 ![Gauge_Fortschritt](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Fortschritt.png)
@@ -51,21 +51,27 @@ Neben der Nadel/Zeigerdarstellung bietet die Gauge noch die Anzeige eines Fortsc
 Ihr seht am äußeren Rand der Skala einen Balken. Dem können zwei Farben zugeordnet werden:
 Hauptfarbe: Die Farbe, die den gesamten Balken darstellt
 Fortschritt: Farbe, die bis zur Position der Nadel/Zeiger angezeigt wird. Daneben kann man über die Breite noch die Stärke des Balkens definieren (für die, die es heftig wollen):
-image
+
+![Gauge_Progress_Fat](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Progressbar_Fat.png)
 
 Wer jetzt keine Nadel/Zeiger mag, kann auch nur mit dem Fortschrittsbalken arbeiten:
-image
+
+![Gauge_Progress_without_Needle](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Progressbar_without_Needle.png)
+
 Dazu wird die Nadel/Zeiger einfach ausgeschaltet.
 
-7. Schritte/Zwischenwerte
-WICHTIG: Die Zwischenschritte sind unabhängig von den vergebenen Maximalwerten der Skala. Wenn Ihr also bei min. und max. die Rahmenbedingungen für die Anzeige der Werte bestimmt hat dass keinen Einfluss auf die hier vergebenen „Strokes“.
+### 7. Schritte/Zwischenwerte
+**WICHTIG: Die Zwischenschritte sind unabhängig von den vergebenen Maximalwerten der Skala. Wenn Ihr also bei min. und max. die Rahmenbedingungen für die Anzeige der Werte bestimmt hat dass keinen Einfluss auf die hier vergebenen „Strokes“.**
 
 Einer der interessantesten Punkte bei den Einstellungen. Hier wird die Skala definiert und z. B. die Warnbereiche:
 Als erstes Bestimmt Ihr hier die Schritte:
-image
+
+![Gauge_Steps](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Steps.png)
 
 Danach die Highlights, also die farblich hervorgehobenen Bereiche in der Skala:
-image
+
+![Gauge_HighLights](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Highlights.png)
+
 Diese beiden Konfigurationen ergeben praktisch die Skala, die Ihr oben seht. Farbwahl und hervorgehobene Bereiche könnt Ihr komplett selber festlegen.
 Dann Könnt Ihr noch die Menge der Zwischenschritte (ohne Wertanzeige) bestimmen:
 image
