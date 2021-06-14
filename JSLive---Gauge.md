@@ -63,6 +63,8 @@ Dazu wird die Nadel/Zeiger einfach ausgeschaltet.
 ### 7. Schritte/Zwischenwerte
 **WICHTIG: Die Zwischenschritte sind unabhängig von den vergebenen Maximalwerten der Skala. Wenn Ihr also bei min. und max. die Rahmenbedingungen für die Anzeige der Werte bestimmt hat dass keinen Einfluss auf die hier vergebenen „Strokes“.**
 
+**Wenn Ihr mit Highlights arbeiten wollt, achtet darauf, dass ihr eine gerade Zahl an Schritten eingegeben habt, sonst kommt es zu Fehldarstellungen.**
+
 Einer der interessantesten Punkte bei den Einstellungen. Hier wird die Skala definiert und z. B. die Warnbereiche:
 Als erstes Bestimmt Ihr hier die Schritte:
 
@@ -73,53 +75,57 @@ Danach die Highlights, also die farblich hervorgehobenen Bereiche in der Skala:
 ![Gauge_HighLights](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Highlights.png)
 
 Diese beiden Konfigurationen ergeben praktisch die Skala, die Ihr oben seht. Farbwahl und hervorgehobene Bereiche könnt Ihr komplett selber festlegen.
+
 Dann Könnt Ihr noch die Menge der Zwischenschritte (ohne Wertanzeige) bestimmen:
-image
-image
-image
-771×399 62.8 KB
-image
-image
-WICHTIG: Hier müsst Ihr mind. 2 angeben. Bei 1 wird kein Zwischenschritt angezeigt.
+
+30 Zwischenschritte:
+![Gauge_mini_Steps_30](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_mini_Steps_30.png)
+
+2 Zwischenschritte:
+![Gauge_mini_Steps_2](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_mini_Steps_2.png)
+
+**WICHTIG: Hier müsst Ihr mind. 2 angeben. Bei 1 wird kein Zwischenschritt angezeigt.**
 
 Als letztes vergebt Ihr die Farben für die Skala:
-image
 
-8. Einstellungen der Radialanzeige
+![Gauge_Scala_Color](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Scale_Color.png)
+
+### 8. Einstellungen der Radialanzeige
 
 Hier wird der Radial-Gauge bestimmt. Die Werte werden in Grad angegeben
 
 Bei einem Halbkreis Fange ich bei Startwinkel 90° an und möchte eine Skala von 180° haben (Winkel der Anzeige):
-image
+
+![Gauge_half_Circle](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_half_Circle.png)
 
 Wenn ich einen Start und einen Endpunkt haben möchte, kann ich das mit verschieben der Winkel erreichen. Wenn ich also den Startwinkel auf 45° und den Winkel der Anzeige auf 270° festlege, sieht die Gauge so aus:
-image
 
-9. Einstellungen der Linearanzeige
+![Gauge_Scale_individual_Circle](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Scale_Round.png)
+
+### 9. Einstellungen der Linearanzeige
 Seite Schritte bestimmt den Grundlegenden Aufbau des Linear-Gauge
 
 Beidseitig:
-image
-image
-831×149 7.82 KB
+
+![Gauge_Scale_Linear](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Scale_Linear.png)
+
 Links (Oben):
-image
-image
-845×152 7.22 KB
+
+![Gauge_Linear_Up](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Scale_Linear_up.png)
+
 Rechts (Unten):
-image
-image
-836×143 7.17 KB
-Bei den Werten (Nummern) verhält es sich genauso.
+
+![Gauge_Linear_Down](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Scale_Linear_down.png)
+
+Bei den Werten (Nummern) verhält es sich genauso. Wählt Ihr die Senkrechte Variante gilt hier das Rechts/Links.
 
 Auch bei den Linearen Gauges funktionieren Nadel und Fortschrittsbalken gleichermaßen.
 
 10. Animation
 
 Die Gauges sind animiert (Ausschlag der Nadel/Zeiger und der Fortschrittsbalken). Hier könnt Ihr die Geschwindigkeit und den Effekt einstellen. Ich habe beispielsweise mal den Bounce-Effekt mit einer relativ langsamen Geschwindigkeit zur Veranschaulichung genommen:
-GIF 01.06.2021 07-34-59 GIF 01.06.2021 07-36-50
 
-image
+![Gauge_Circle_Animation](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Circle_Animation.gif)![Gauge_Linear_Animation](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Linear_Animation.gif)
 
 Dies sind nur Beispiele, am Besten, Ihr spielt hier selber mal mit den verschiedenen Effekten, die Zur Verfügung stehen.
 
