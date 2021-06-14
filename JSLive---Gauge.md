@@ -1,0 +1,120 @@
+### 1. Vorlage
+Kreisförmigen Anzeige (CanvasGauges-Radial)
+Waagerechte, gerade Anzeige (CanvasGauges-Linear)
+Senkrechte, gerade Anzeige (CanvasGauges-Linear(vertical))
+Kompass (Anzeige von z.B. Windrichtung)
+
+![Gauge_Windrose](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Windrose.gif)
+
+### 2. Titel
+Erklärt sich wohl von selber. :wink:
+
+### 3. Platte
+Gestaltet den Hintergrund. Die Platte wird immer als ganzes dargestellt. Sollte also nicht zum Einsatz kommen, wenn Ihr nur einen Halbkreis darstellen wollt:
+![Gauge_Plate](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Plate.png)
+
+Bei der Platte kann man den Farbverlauf gestalten. Dabei ist Haupt die Farbe des Zentrums und Ende die Farbe am Rand. Zusätzlich kann man noch den Transparent-Level bestimmen:
+
+![Gauge_Plate_Color](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Plate_Color.png)
+
+### 4. Nadel/Zeiger
+Die Nadel definiert das Design des Anzeigers. Hier gibt es zwei Formen:
+Der Pfeil geht immer über die Mitte der Gauge hinaus oder endet in der Mitte. Er stellt eine Kompassnadel dar:
+
+![Gauge_Needle](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Needle.png)
+
+Dabei bestimmt der Startpunkt die Länge der gegenpoligen Seite (Süd). Der Endpunkt Die Länge der Nordnadel:
+
+![Gauge_Needle_Setting](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Needle_Settings.png) 
+
+Ergibt demzufolge diese Nadel:
+
+![Gauge_Needle_Test](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Needle_Test.png)
+
+Der Zeiger(Linie) Ist eine Pegelanzeige:
+Hier bestimmt der Startpunkt die Entfernung vom Mittelpunkt und das Ende die Nähe zum Rand. Mit der Breite bestimmen wir die Dicke des Zeigers:
+
+![Gauge_Needle_Line](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Needle_Line.png)
+
+###5. Wert
+Hier kann definiert werden, mit welcher Farbe/Schrift der Wert als Text UNTER der Gauge dargestellt wird. WICHTIG: Wenn Ihr eine Halbkreis-Gauge entwerft, solltet Ihr die Nutzung der Wert-Anzeige vermeiden. Diese erscheint nicht direkt unter dem Halbkreis, sondern unterhalb des gedachten Vollkreis, also weit entfernt von der dargestellten Gauge:
+
+![Gauge_Wert](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Wert.png)
+
+Das lässt sich auch nicht anders ausrichten.
+
+6. Fortschrittsbalken
+Neben der Nadel/Zeigerdarstellung bietet die Gauge noch die Anzeige eines Fortschrittbalkens:
+
+![Gauge_Fortschritt](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Fortschritt.png)
+
+Ihr seht am äußeren Rand der Skala einen Balken. Dem können zwei Farben zugeordnet werden:
+Hauptfarbe: Die Farbe, die den gesamten Balken darstellt
+Fortschritt: Farbe, die bis zur Position der Nadel/Zeiger angezeigt wird. Daneben kann man über die Breite noch die Stärke des Balkens definieren (für die, die es heftig wollen):
+image
+
+Wer jetzt keine Nadel/Zeiger mag, kann auch nur mit dem Fortschrittsbalken arbeiten:
+image
+Dazu wird die Nadel/Zeiger einfach ausgeschaltet.
+
+7. Schritte/Zwischenwerte
+WICHTIG: Die Zwischenschritte sind unabhängig von den vergebenen Maximalwerten der Skala. Wenn Ihr also bei min. und max. die Rahmenbedingungen für die Anzeige der Werte bestimmt hat dass keinen Einfluss auf die hier vergebenen „Strokes“.
+
+Einer der interessantesten Punkte bei den Einstellungen. Hier wird die Skala definiert und z. B. die Warnbereiche:
+Als erstes Bestimmt Ihr hier die Schritte:
+image
+
+Danach die Highlights, also die farblich hervorgehobenen Bereiche in der Skala:
+image
+Diese beiden Konfigurationen ergeben praktisch die Skala, die Ihr oben seht. Farbwahl und hervorgehobene Bereiche könnt Ihr komplett selber festlegen.
+Dann Könnt Ihr noch die Menge der Zwischenschritte (ohne Wertanzeige) bestimmen:
+image
+image
+image
+771×399 62.8 KB
+image
+image
+WICHTIG: Hier müsst Ihr mind. 2 angeben. Bei 1 wird kein Zwischenschritt angezeigt.
+
+Als letztes vergebt Ihr die Farben für die Skala:
+image
+
+8. Einstellungen der Radialanzeige
+
+Hier wird der Radial-Gauge bestimmt. Die Werte werden in Grad angegeben
+
+Bei einem Halbkreis Fange ich bei Startwinkel 90° an und möchte eine Skala von 180° haben (Winkel der Anzeige):
+image
+
+Wenn ich einen Start und einen Endpunkt haben möchte, kann ich das mit verschieben der Winkel erreichen. Wenn ich also den Startwinkel auf 45° und den Winkel der Anzeige auf 270° festlege, sieht die Gauge so aus:
+image
+
+9. Einstellungen der Linearanzeige
+Seite Schritte bestimmt den Grundlegenden Aufbau des Linear-Gauge
+
+Beidseitig:
+image
+image
+831×149 7.82 KB
+Links (Oben):
+image
+image
+845×152 7.22 KB
+Rechts (Unten):
+image
+image
+836×143 7.17 KB
+Bei den Werten (Nummern) verhält es sich genauso.
+
+Auch bei den Linearen Gauges funktionieren Nadel und Fortschrittsbalken gleichermaßen.
+
+10. Animation
+
+Die Gauges sind animiert (Ausschlag der Nadel/Zeiger und der Fortschrittsbalken). Hier könnt Ihr die Geschwindigkeit und den Effekt einstellen. Ich habe beispielsweise mal den Bounce-Effekt mit einer relativ langsamen Geschwindigkeit zur Veranschaulichung genommen:
+GIF 01.06.2021 07-34-59 GIF 01.06.2021 07-36-50
+
+image
+
+Dies sind nur Beispiele, am Besten, Ihr spielt hier selber mal mit den verschiedenen Effekten, die Zur Verfügung stehen.
+
+Auf die anderen Punkte (Experte, Konfiguration und öffne Link) gehe ich hier nicht ein, da dies nur helfen soll, ansehnliche Gauges zu erstellen.
