@@ -14,11 +14,7 @@ Unter Legende kann das Aussehen der Auflistung der Datenpunkte modifiziert werde
 Wir haben einige der von Google-Fonts ( Browse Fonts - Google Fonts) zur Verfügung gestellten Schriften als Vorauswahl in die Module integriert. Damit sollten alle Bedürfnisse abgedeckt sein. Von kondensed bis auffällig. Bitte schaut Euch immer an, welche Auswirkung die Schriftauswahl hat.
 Am Besten macht es sich, über „öffne Link“ das Ergebnis Eurer Einstellungen direkt im Browser zu betrachten. Ihr braucht den Link nur einmalig aufrufen und er passt sich immer, wenn Ihr auf „Einstellungen übernehmen“ klickt an.
 Der Punkt „Box Breite“ bestimmt in der Legende die Breite der Farbbox:
-Boxbreite 10: 
-![PIE_BOX_10](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_10.png)
-
-Boxbreite 120: 
-![PIE_Box_120](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_120.png)
+Boxbreite 10: ![PIE_BOX_10](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_10.png) Boxbreite 120: ![PIE_Box_120](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_120.png)
 
 Position: Position der LEgende (LInks, rechts, oben, unten
 
