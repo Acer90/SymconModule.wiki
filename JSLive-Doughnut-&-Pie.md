@@ -3,19 +3,22 @@ Als Erstes müsst Ihr Euch entscheiden, ob Ihr eine Torte oder einen Doughnut ha
 ### 1. Titel
 Anders als bei der Gauge kann bei dem Pie/Doughnut die Position des Titels verändert werden.
 
-image
+![PIE_Titel](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Titel.png)
 
 Alles Andere ist hier selbsterklärend.
 
 ### 2. Legende
 Unter Legende kann das Aussehen der Auflistung der Datenpunkte modifiziert werden. Die möglichen Einstellungen hier sind selbsterklärend.
-Kurz nur zum Thema Schriftauswahl:
+
+**Kurz nur zum Thema Schriftauswahl:**
 Wir haben einige der von Google-Fonts ( Browse Fonts - Google Fonts) zur Verfügung gestellten Schriften als Vorauswahl in die Module integriert. Damit sollten alle Bedürfnisse abgedeckt sein. Von kondensed bis auffällig. Bitte schaut Euch immer an, welche Auswirkung die Schriftauswahl hat.
 Am Besten macht es sich, über „öffne Link“ das Ergebnis Eurer Einstellungen direkt im Browser zu betrachten. Ihr braucht den Link nur einmalig aufrufen und er passt sich immer, wenn Ihr auf „Einstellungen übernehmen“ klickt an.
 Der Punkt „Box Breite“ bestimmt in der Legende die Breite der Farbbox:
 Boxbreite 10: 
-image Boxbreite 120: 
-image
+![PIE_BOX_10](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_10.png)
+
+Boxbreite 120: 
+![PIE_Box_120](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_120.png)
 
 Position: Position der LEgende (LInks, rechts, oben, unten
 
