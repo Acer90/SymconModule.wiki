@@ -92,42 +92,37 @@ Den meisten Platz in diesem kleinen Tutorial werde ich nämlich für die Datenpf
 Um das mit den Daten verständlich zu machen, fangen wir mal bei Excel an :joy::
 Wir haben ein Gitter mit Spalten und Zeilen. Jede Zeile entspricht einer Reihe von Daten. Dabei geht es nicht um archivierte Daten eines Zeitraums sondern vielmehr um Daten einer Aktorensorte:
 
-image
-image
-996×183 8.55 KB
+![PIE_EXCEL](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Table_Excel.png)
 
-Daraus basteln wir uns jetzt einen wunderschönen Doughnut und Kuchen. Wenn wir uns den Punkt „Daten“ ansehen, dann gibt es da noch den Punkt „Datasets“. Dadrunter finden wir den unscheinbaren, aber mächtigen „Hinzufügen“ Button. Einmal geklickt, öffnet sich ein neues Fenster
-image
-image
-646×816 22 KB
+Daraus basteln wir uns jetzt einen wunderschönen Doughnut und Kuchen. Wenn wir uns den Punkt „Daten“ ansehen, dann gibt es da noch den Punkt „Datasets“. Dadrunter finden wir den unscheinbaren, aber mächtigen „Hinzufügen“ Button. Einmal geklickt, öffnet sich ein neues Fenster:
+
+![PIE_Listenelement](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Listenelement.png)
 
 Die Reihenfolge gibt später die Position dieses Datenrings im Doughnut/Pie an. Also ob er ganz außen oder ganz innen sitzen soll.
 Der Titel ist in dem Fall unserer Tabelle zu entnehmen und heißt im Beispiel:„Luftfeuchtigkeit“. Wenn das erledigt ist, geht es weiter. Wieder auf den Punkt "Zufügen"Klicken. Ein neues Fenster öffnet sich und hier werden dann die einzelnen Werte-Variablen hinterlegt:
 
-image
-image
-633×766 19.8 KB
+![PIE_ListenElement_bearbeiten](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Listenelement_bearbeiten.png)
 
 Also kommen hier als Listenelemente die Variablen für Die Luftfeuchtigkeit entsprechend der einzelnen Räume rein.
 WICHTIG: JEDE Variable muss einen Namen und ein Profil erhalten:
 
-image
+![PIE_Var_Profil](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Var_Profil.png)
 
 Wenn Alles korrekt gelaufen ist, sollte jetzt der erste Ring des Doughnuts/Pie erscheinen:
 
-image
+![PIE_Daten_1](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Daten_1.png)
 
 Das Ganze machen wir dann noch mit der Temperatur.
 
-image
+![PIE_Daten_2](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Daten_Zwei.png)
 
 Und zu guter Letzt noch mit der Helligkeit:
 
-image
+![PIE_Daten_3](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Daten_drei.png)
 
 Und schon hat man die ersten Doughnuts gebacken. Als Pie sieht das dann ähnlich aus:
 
-image image
+![PIE_PIE_Daten](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_PIE_Daten_1.png)![PIE_PIE_Daten_360](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_PIE_Daten_360_Grad.png)
 
 Natürlich kann man auch hier noch nette Gimmicks nutzen:
 Reihenfolge: Sowohl in den Datasets, also auch in den Listenelementen kann ich die Reihenfolge bestimmen.
