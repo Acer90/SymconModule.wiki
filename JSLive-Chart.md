@@ -1,9 +1,17 @@
 ### 1. Titel ###
-Position: Der Titel kann "Oben", "Links", "Rechts" oder "Unten" vom Chart platziert werden.
+#### Position ####
+Der Titel kann "Oben", "Links", "Rechts" oder "Unten" vom Chart platziert werden.
 
-Titel oben positioniert ![Chart_Titel_Oben](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Titel_Oben.png)
+![Chart_Titel_Oben](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Titel_Oben.png) Titel oben positioniert 
 
-Titel Links positioniert ![Chart_Titel_Links](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Titel_links.png)
+![Chart_Titel_Links](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Titel_links.png) Titel Links positioniert 
 ### 2. Achsen ###
+#### Anzeigen ####
+![Chart_Achsen_Anzeigen](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_anzeigen.png) Aktiviert 
 
+![Chart_Achsen_Aus](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_Aus.png) Deaktiviert 
 
+#### Anzeigen->Beschriftung
+
+![Suffix](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_anzeigen1.png) Suffix
+![Profil](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achse_Profil.png) Profil
