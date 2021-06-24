@@ -12,7 +12,7 @@ Der Titel kann "Oben", "Links", "Rechts" oder "Unten" vom Chart platziert werden
 
 #### Anzeigen->Beschriftung
 
-![Chart_Suffix](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_anzeigen.png) Suffix  
+![Chart_Suffix](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_anzeigen.png) Suffix 
 ![Profil](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achse_Profil.png) Profil
 ![Chart_Profil_Suffix](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achse_Profil_Einheit.png) Profil(Suffix)
 
