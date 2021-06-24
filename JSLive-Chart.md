@@ -8,7 +8,7 @@ Der Titel kann "Oben", "Links", "Rechts" oder "Unten" vom Chart platziert werden
 ### 2. Achsen ###
 #### Anzeigen ####
 ![Chart_Achsen_Anzeigen](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_anzeigen.png) Aktiviert 
-![Chart_Deaktiviert](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achse_ohne%20Chsenbeschriftung.png) Deaktiviert 
+![Chart_Achsen_Anzeigen](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_Aus.png) Deaktiviert 
 
 #### Anzeigen->Beschriftung
 
