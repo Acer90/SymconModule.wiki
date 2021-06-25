@@ -70,4 +70,9 @@ Unter "Ausrichtung" lässt sich dann noch einstellen, ob die Legende z.B. Oben/M
 Links/Ende ![Chart Links Ende](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Legende_links_ende.png)
 Unten/Anfang ![Chart_Unten_Anfang](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Legende_unten_anfang.png)
 
+## 3. Boxbreite
+Die Boxbreite bestimmt die Größe der Farbbox in der Legende:
+
+Boxbreite 10: ![Chart_Box_10](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_10.png)
+Boxbreite 120: ![Chart_Box_120](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_120.png)
 
