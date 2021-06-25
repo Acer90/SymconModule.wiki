@@ -39,6 +39,8 @@ Punkte werden immer dann eingesetzt, wenn ich im Chart z.B. sehen will, wann ein
 
 ### Radius
 Der Radius bestimmt die Größe des genutzten Punktes. Dabei ist es egal, ob es sich um einen Punkt, ein Kreuz, oder ähnliches handelt.
+![Chart_Radius_10](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Radius_10.png)
+![Chart_Radius_20](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Radius_20.png)
 
 ### Hover-Radius
 Wenn man mit Datenpunkten arbeitet, so können bei Annäherung mit der Maus an den Datenpunkt Tooltips angezeigt werden, aus denen z.B. der aktuelle Wert ersichtlich wird. Mittels des "Hover-Radius" kann man einstellen, wie nah man an den Punkt kommen muss, um den Tooltip zu öffnen.
