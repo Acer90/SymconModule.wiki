@@ -55,3 +55,5 @@ Bei "Strich" und "Line" ist zu beachten, dass "Line" einen waagerechten Strich z
 
 Linie ![Chart_Punkt_Linie](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Punkt_line.png)
 Strich ![Chart_Punkt_Strich](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Punkt_Strich.png)
+
+## 4. Legende
