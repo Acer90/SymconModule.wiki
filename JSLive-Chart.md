@@ -39,7 +39,6 @@ Punkte werden immer dann eingesetzt, wenn ich im Chart z.B. sehen will, wann ein
 
 ### Radius
 Der Radius bestimmt die Größe des genutzten Punktes. Dabei ist es egal, ob es sich um einen Punkt, ein Kreuz, oder ähnliches handelt.
-
 10 Punkte![Chart_Radius_10](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Radius_10.png) 
 20 Punkte![Chart_Radius_20](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Radius_20.png) 
 
