@@ -76,3 +76,11 @@ Die Boxbreite bestimmt die Größe der Farbbox in der Legende:
 Boxbreite 10: ![Chart_Box_10](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_10.png)
 Boxbreite 120: ![Chart_Box_120](https://github.com/Acer90/SymconModule/blob/alpha/imgs/PIE_Box_120.png)
 
+# Tooltips
+Mit den Tooltips kann man bei Berührung oder Annäherung an einen Datenpunkt Details zu diesem einblenden.
+
+## 1. Position
+Mit der Position kann man bestimmen, ob ein Tooltip dicht am Datenpunkt angezeigt wird (am nächsten), oder etwas weiter entfernt von diesem (Average):
+
+am nächsten ![Chart_Tooltip_Near](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Tooltip_Near.png)
+Entfernt ![Chart_Tooltip_Nahe](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Tooltip_Average.png)
