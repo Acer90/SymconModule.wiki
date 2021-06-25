@@ -42,5 +42,6 @@ Der Radius bestimmt die Größe des genutzten Punktes. Dabei ist es egal, ob es 
 
 ### Hover-Radius
 Wenn man mit Datenpunkten arbeitet, so können bei Annäherung mit der Maus an den Datenpunkt Tooltips angezeigt werden, aus denen z.B. der aktuelle Wert ersichtlich wird. Mittels des "Hover-Radius" kann man einstellen, wie nah man an den Punkt kommen muss, um den Tooltip zu öffnen.
+
 ![Chart_Hover-Radius](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Hover-Radius.png)
 
