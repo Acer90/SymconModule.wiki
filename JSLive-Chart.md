@@ -67,4 +67,7 @@ Die Legende kann natürlich ein- und ausgeblendet werden. Auch die Position kann
 ## 2. Ausrichtung
 Unter "Ausrichtung" lässt sich dann noch einstellen, ob die Legende z.B. Oben/Mittig oder z.B. Unten/Anfang (Links) dargestellt wird. Diese Positionierung geht auch bei der seitlichen Darstellung, wobei es sich folgendermaßen verhält: Anfang ist oben, Mittig ist Mittig und Ende ist unten. Somit kann man die Legende komplett seinen Vorstellungen positionieren.
 
+Links/Ende ![Chart Links Ende](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Legende_links_ende.png)
+Unten/Anfang ![Chart_Unten_Anfang](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Legende_unten_anfang.png)
+
 
