@@ -49,3 +49,8 @@ Wenn man mit Datenpunkten arbeitet, so können bei Annäherung mit der Maus an d
 
 ![Chart_Hover-Radius](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Hover-Radius.png)
 
+### Punkte
+Unter Punkte kann die Form der gezeigten Punkte variiert werden. Zur Auswahl stehen hier: Kreis, Kreuz(+), Kreuz(X), Strich, Line, Quadrat, Quadrat abgerundet, Raute, Stern und Dreieck.
+Bei "Strich" und "Line" ist zu beachten, dass "Line" einen waagerechten Strich zentral an den Datenpunkt zeichnet. Bei "Strich" beginnt die gezeichnete Linie direkt am Datenpunkt und zieht sich dann nach rechts weiter.
+Linie![Chart_Punkt_Linie](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Punkt_line.png)
+Strich![Chart_Punkt_Strich](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Punkt_Strich.png)
