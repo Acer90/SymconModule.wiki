@@ -23,11 +23,13 @@ An der Achse können mehrere Varianten angezeigt werden. Entweder nur die Wert-E
 ![Chart_Profil_Suffix](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achse_Profil_Einheit.png) Profil(Suffix)
 
 ### Rand zeichnen
+Diese Funktion "kästelt" den Chart ein. Dabei wird ein Rand um drei Seiten gezogen: Oben, Unten und Links. Die Rechte Seite bleibt offen.
 
 ![Chart_Rand ein](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_Rand.png) Eingeschaltet
 ![Chart_Rand aus](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Rand_aus.png) Abgeschaltet
 
 ### Im Diagrammbereich zeichnen
+Um die auf der X-Achse vorhandenen Datenpunkte (im Beispiel die Zeitachse) bei großen Charts besser zu erkennen, gibt es die Möglichkeit an den Verschiedenen Datenpunkten Hilfslinien zu zeichnen. Diese Funktion hat auch Einfluss auf den Punkt "Rand zeichnen". Wird "Im Diagramm zeichnen" deaktiviert, zeichnet die Funktion "Rand zeichnen" nur den linken und unteren Rahmen.
 
 ![Chart_Zeichnen_Aus](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Diagrammbereich_Zeichnen_aus.png) Ausgeschaltet
 ![Chart_Zeichnen_ein](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Diagrammbereich_Zeichnen_an.png) Eingeschaltet
