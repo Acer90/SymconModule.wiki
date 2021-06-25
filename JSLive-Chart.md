@@ -35,6 +35,7 @@ Um die auf der X-Achse vorhandenen Datenpunkte (im Beispiel die Zeitachse) bei g
 ![Chart_Zeichnen_ein](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Diagrammbereich_Zeichnen_an.png) Eingeschaltet
 ## 3. Punkte
 Punkte werden immer dann eingesetzt, wenn ich im Chart z.B. sehen will, wann ein bestimmter Wert erhoben wurde. Der Eingang eines neuen Wertes wird dann mittels eines individuell konfigurierbaren Punktes im Chart markiert.
+
 ![Chart_Punkte](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Punkte.png)
 
 ### Radius
