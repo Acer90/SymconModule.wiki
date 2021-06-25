@@ -21,3 +21,8 @@ Der Titel kann "Oben", "Links", "Rechts" oder "Unten" vom Chart platziert werden
 
 ![Chart_Rand ein](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Achsen_Rand.png) Eingeschaltet
 ![Chart_Rand aus](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Rand_aus.png) Abgeschaltet
+
+### Im Diagrammbereich zeichnen
+
+![Chart_Zeichnen_Aus](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Diagrammbereich_Zeichnen_aus.png) Ausgeschaltet
+![Chart_Zeichnen_ein](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Diagrammbereich_Zeichnen_an.png) Eingeschaltet
