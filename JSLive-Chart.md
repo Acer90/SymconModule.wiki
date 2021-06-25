@@ -33,3 +33,4 @@ Um die auf der X-Achse vorhandenen Datenpunkte (im Beispiel die Zeitachse) bei g
 
 ![Chart_Zeichnen_Aus](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Diagrammbereich_Zeichnen_aus.png) Ausgeschaltet
 ![Chart_Zeichnen_ein](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Diagrammbereich_Zeichnen_an.png) Eingeschaltet
+## 3. Punkte
