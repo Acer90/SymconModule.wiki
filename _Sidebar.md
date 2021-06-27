@@ -1,7 +1,7 @@
 # JSLive
 - [Home][home]
 - [JSLive][jslive]
-  - [Beispiel-Exports] [Beispiele]
+  - [Beispiel-Exporte][Beispiele]
   - [Gauge][jslivegauge]
   - [Doughnut & Pie][jsliveDoughnutPie]
   - [Chart][JSLiveChart]
