@@ -89,7 +89,9 @@ Dann Könnt Ihr noch die Menge der Zwischenschritte (ohne Wertanzeige) bestimmen
 
 ### Neue Funktion - Exact Ticks
 
-Wenn in der Skala mit dynamischen Zwischenschritten gearbeitet werden soll (z.B. für einen Detailbereich) muss dieser Punkt aktiviert werden. Ansonsten kommt es zu einer linearen Darstellung der Schritte, egal, welchen Wert sie auf der Skala darstellen sollen. Als Beispiel:
+Wenn in der Skala mit dynamischen Zwischenschritten gearbeitet werden soll (z.B. für einen Detailbereich) muss dieser Punkt aktiviert werden. Ansonsten kommt es zu einer linearen Darstellung der Schritte, egal, welchen Wert sie auf der Skala darstellen sollen.
+
+Als Beispiel:
 <img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/GAUGE_Exact_Ticks.png" width="400" />
 
 Durch die lineare Skala wird bei dem Wert 23 die Nadel irgendwo bei dem Wert 11 landen (linkes Gauge). Da wir aber in den Detailbereichen eine genauere Anzeige brauchen, aktivieren wir die Funktion "Exact Ticks". Nun werden die von uns gesetzten Zwischenschritte korrekt auf der Skala verzeichnet und die Nadel zeigt die zum Wert passende Position an (rechtes Gauge).
