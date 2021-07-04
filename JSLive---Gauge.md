@@ -1,23 +1,24 @@
-### 1. Vorlage
+# Vorlage
 Kreisförmigen Anzeige (CanvasGauges-Radial)
 Waagerechte, gerade Anzeige (CanvasGauges-Linear)
 Senkrechte, gerade Anzeige (CanvasGauges-Linear(vertical))
 Kompass (Anzeige von z.B. Windrichtung)
 
-![Gauge_Windrose](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Windrose.gif)
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Windrose.gif" width="200" />
 
-### 2. Titel
+# Titel
 Erklärt sich wohl von selber. :wink:
 
-### 3. Platte
+# Platte
 Gestaltet den Hintergrund. Die Platte wird immer als ganzes dargestellt. Sollte also nicht zum Einsatz kommen, wenn Ihr nur einen Halbkreis darstellen wollt:
-![Gauge_Plate](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Plate.png)
+
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Plate.png" width="200" />
 
 Bei der Platte kann man den Farbverlauf gestalten. Dabei ist Haupt die Farbe des Zentrums und Ende die Farbe am Rand. Zusätzlich kann man noch den Transparent-Level bestimmen:
 
-![Gauge_Plate_Color](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Plate_Color.png)
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Plate_Color.png" width="350" />
 
-### 4. Nadel/Zeiger
+# Nadel/Zeiger
 Die Nadel definiert das Design des Anzeigers. Hier gibt es zwei Formen:
 Der Pfeil geht immer über die Mitte der Gauge hinaus oder endet in der Mitte. Er stellt eine Kompassnadel dar:
 
@@ -25,7 +26,7 @@ Der Pfeil geht immer über die Mitte der Gauge hinaus oder endet in der Mitte. E
 
 Dabei bestimmt der Startpunkt die Länge der gegenpoligen Seite (Süd). Der Endpunkt Die Länge der Nordnadel:
 
-![Gauge_Needle_Setting](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Needle_Settings.png) 
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Needle_Settings.png" width="450" />
 
 Ergibt demzufolge diese Nadel:
 
@@ -36,14 +37,14 @@ Hier bestimmt der Startpunkt die Entfernung vom Mittelpunkt und das Ende die Nä
 
 ![Gauge_Needle_Line](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Needle_Line.png)
 
-### 5. Wert
+# Wert
 Hier kann definiert werden, mit welcher Farbe/Schrift der Wert als Text UNTER der Gauge dargestellt wird. WICHTIG: Wenn Ihr eine Halbkreis-Gauge entwerft, solltet Ihr die Nutzung der Wert-Anzeige vermeiden. Diese erscheint nicht direkt unter dem Halbkreis, sondern unterhalb des gedachten Vollkreis, also weit entfernt von der dargestellten Gauge:
 
 ![Gauge_Wert](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Wert.png)
 
 Das lässt sich auch nicht anders ausrichten.
 
-### 6. Fortschrittsbalken
+# Fortschrittsbalken
 Neben der Nadel/Zeigerdarstellung bietet die Gauge noch die Anzeige eines Fortschrittbalkens:
 
 ![Gauge_Fortschritt](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Fortschritt.png)
@@ -60,10 +61,10 @@ Wer jetzt keine Nadel/Zeiger mag, kann auch nur mit dem Fortschrittsbalken arbei
 
 Dazu wird die Nadel/Zeiger einfach ausgeschaltet.
 
-### 7. Schritte/Zwischenwerte
+# Schritte/Zwischenwerte
 **WICHTIG: Die Zwischenschritte sind unabhängig von den vergebenen Maximalwerten der Skala. Wenn Ihr also bei min. und max. die Rahmenbedingungen für die Anzeige der Werte bestimmt hat dass keinen Einfluss auf die hier vergebenen „Strokes“.**
 
-**Wenn Ihr mit Highlights arbeiten wollt, achtet darauf, dass ihr eine gerade Zahl an Schritten eingegeben habt, sonst kommt es zu Fehldarstellungen.**
+**Wenn Ihr mit Highlights arbeiten wollt, achtet darauf, dass ihr "Exact ticks" aktiviert habt, sonst kommt es zu Fehldarstellungen.**
 
 Einer der interessantesten Punkte bei den Einstellungen. Hier wird die Skala definiert und z. B. die Warnbereiche:
 Als erstes Bestimmt Ihr hier die Schritte:
@@ -86,11 +87,21 @@ Dann Könnt Ihr noch die Menge der Zwischenschritte (ohne Wertanzeige) bestimmen
 
 **WICHTIG: Hier müsst Ihr mind. 2 angeben. Bei 1 wird kein Zwischenschritt angezeigt.**
 
-Als letztes vergebt Ihr die Farben für die Skala:
+### Neue Funktion - Exact Ticks
+
+Wenn in der Skala mit dynamischen Zwischenschritten gearbeitet werden soll (z.B. für einen Detailbereich) muss dieser Punkt aktiviert werden. Ansonsten kommt es zu einer linearen Darstellung der Schritte, egal, welchen Wert sie auf der Skala darstellen sollen. Als Beispiel:
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/GAUGE_Exact_Ticks.png" width="400" />
+
+Durch die lineare Skala wird bei dem Wert 23 die Nadel irgendwo bei dem Wert 11 landen (linkes Gauge). Da wir aber in den Detailbereichen eine genauere Anzeige brauchen, aktivieren wir die Funktion "Exact Ticks". Nun werden die von uns gesetzten Zwischenschritte korrekt auf der Skala verzeichnet und die Nadel zeigt die zum Wert passende Position an (rechtes Gauge).
+Bei der linearen Gauge sieht das Ganze dann so aus:
+
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Exact_Ticks_Linear.png" width="500" />
+
+## Farben der Skala
 
 ![Gauge_Scala_Color](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Scale_Color.png)
 
-### 8. Einstellungen der Radialanzeige
+# Einstellungen der Radialanzeige
 
 Hier wird der Radial-Gauge bestimmt. Die Werte werden in Grad angegeben
 
@@ -102,7 +113,7 @@ Wenn ich einen Start und einen Endpunkt haben möchte, kann ich das mit verschie
 
 ![Gauge_Scale_individual_Circle](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_Scale_Round.png)
 
-### 9. Einstellungen der Linearanzeige
+# Einstellungen der Linearanzeige
 Seite Schritte bestimmt den Grundlegenden Aufbau des Linear-Gauge
 
 Beidseitig:
@@ -121,7 +132,7 @@ Bei den Werten (Nummern) verhält es sich genauso. Wählt Ihr die Senkrechte Var
 
 Auch bei den Linearen Gauges funktionieren Nadel und Fortschrittsbalken gleichermaßen.
 
-10. Animation
+# Animation
 
 Die Gauges sind animiert (Ausschlag der Nadel/Zeiger und der Fortschrittsbalken). Hier könnt Ihr die Geschwindigkeit und den Effekt einstellen. Ich habe beispielsweise mal den Bounce-Effekt mit einer relativ langsamen Geschwindigkeit zur Veranschaulichung genommen:
 
