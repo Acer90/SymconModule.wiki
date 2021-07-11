@@ -83,4 +83,13 @@ Mit den Tooltips kann man bei Berührung oder Annäherung an einen Datenpunkt De
 Mit der Position kann man bestimmen, ob ein Tooltip dicht am Datenpunkt angezeigt wird (am nächsten), oder etwas weiter entfernt von diesem (Average):
 
 am nächsten ![Chart_Tooltip_Near](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Tooltip_Near.png)
+
 Entfernt ![Chart_Tooltip_Nahe](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Tooltip_Average.png)
+
+## 2. Modus
+Über den Modus legt man fest, welche Daten angezeigt werden sollen:
+
+Index: Die zusammenstehenden Punkte werden gelistet
+
+Datensatz: Die Historie zu einem Punkt wird gelistet
+Punkt: Der Wert des betreffenden Punktes wird einzeln angezeigt
