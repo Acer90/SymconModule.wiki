@@ -3,9 +3,10 @@
 
   Der Titel kann "Oben", "Links", "Rechts" oder "Unten" vom Chart platziert werden.
 
-  ![Chart_Titel_Oben](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Titel_Oben.png) Titel oben positioniert 
+  <img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Titel_Oben.png" width="300" />Chart_Titel_Oben
 
-  ![Chart_Titel_Links](https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Titel_links.png) Titel Links positioniert 
+  <img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Chart_Titel_links.png" width="100" height="200" />Chart_Titel_Links
+
 
 # Achsen
 ## 1. Anzeigen
@@ -89,7 +90,31 @@ Entfernt ![Chart_Tooltip_Nahe](https://github.com/Acer90/SymconModule/blob/alpha
 ## 2. Modus
 Über den Modus legt man fest, welche Daten angezeigt werden sollen:
 
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_ToolTip_Index.png" width="200" />
+
 Index: Die zusammenstehenden Punkte werden gelistet
 
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_ToolTip_Datensatz.png" width="200" />
+
 Datensatz: Die Historie zu einem Punkt wird gelistet
+
+<img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_ToolTip_Punkt.png" width="200" />
+
 Punkt: Der Wert des betreffenden Punktes wird einzeln angezeigt
+
+## 3. Schrift
+
+Alle bekannten Modifikationen (Farbe, Font, Größe)
+
+## 4. Eckradius
+Über den Eckradius kann man der Tooltip-Bo weiche Kanten geben. 
+
+Beispiele:
+
+0  Punkte <img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_ToolTip_Eck_0.png" width="200" />
+
+10 Punkte <img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_ToolTip_Eck_10.png" width="200" />
+
+30 Punkte <img src="https://github.com/Acer90/SymconModule/blob/alpha/imgs/Gauge_ToolTip_Eck_30.png" width="200" />
+
+# Animation
